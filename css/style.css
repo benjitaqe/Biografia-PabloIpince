@@ -106,7 +106,7 @@ section {
     height: 70vh; 
 }
 
-#carouselExampleFade {
+.carouselExampleFade {
     position: absolute; 
     z-index: 1; 
     top: 0;
@@ -115,12 +115,12 @@ section {
     bottom: 0; 
 }
 
-#carouselExampleFade .carousel-inner,
-#carouselExampleFade .carousel-item {
+.carousel-inner,
+.carousel-item {
     height: 100%; 
 }
 
-#carouselExampleFade .carousel-item img {
+.carousel-item img {
     object-fit: cover; 
     height: 100%;
     width: 100%;
@@ -156,7 +156,7 @@ section {
     z-index: 4 !important; 
 }
 
-#quien-es .img-circular {
+.img-circular {
     width: 280px;
     height: 280px;
     object-fit: cover;
@@ -166,7 +166,7 @@ section {
     margin: 0 auto; 
 }
 
-#quien-es .habilidades-container {
+.habilidades-container {
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -174,18 +174,18 @@ section {
     margin: 40px auto;
 }
 
-#quien-es .habilidades-lateral {
+.habilidades-lateral {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
     align-items: flex-end; 
 }
 
-#quien-es .habilidades-lateral.derecha {
+.habilidades-lateral.derecha {
     align-items: flex-start; 
 }
 
-#quien-es .badge-habilidad {
+.badge-habilidad {
     background-color: var(--primary-color) !important;
     padding: 8px 12px;
     margin: 10px 0;
@@ -296,7 +296,7 @@ section {
 }
 
 .image-side {
-    background-image: url('../img/agenda-nueva.jpg') !important; 
+    background-image: url('../img/agenda-nueva.JPG') !important; 
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center bottom;
@@ -349,7 +349,7 @@ section {
     color: white;
 }
 
-#mensaje-exito {
+.mensaje-exito {
     display: none;
     padding: 20px;
     background-color: #d4edda;
@@ -385,16 +385,16 @@ footer.bg-dark {
 }
 
 @media (max-width: 768px) {
-    #quien-es .habilidades-container {
+    .habilidades-container {
         flex-direction: column;
         align-items: center;
     }
-    #quien-es .habilidades-lateral {
+    .habilidades-lateral {
         width: 100%;
         align-items: center;
         margin-top: 20px;
     }
-    #quien-es .habilidades-lateral.derecha {
+    .habilidades-lateral.derecha {
         align-items: center;
     }
     .floating-btn {
