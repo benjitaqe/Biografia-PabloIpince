@@ -720,52 +720,21 @@
                     <h2 class="mb-2">Agenda tu Consulta</h2>
                     <p class="mb-4 text-white-50">Déjanos tus datos y te contactaremos para evaluar tu proyecto.</p>
 
-                    <div id="form-container">
-                        <form action="https://formsubmit.co/ajax/pabloipinceasesorias@gmail.com" method="POST" id="contact-form">
-                            <input type="hidden" name="_subject" value="Nuevo mensaje desde tu Web!">
-                            <input type="hidden" name="_captcha" value="false">
-
-                            <div class="row g-3">
-                                <div class="col-md-6">
-                                    <label for="nombre" class="form-label">Nombre</label>
-                                    <input type="text" class="form-control" id="nombre" name="Nombre" placeholder="Tu nombre" required>
-                                </div>
-                                <div class="col-md-6">
-                                    <label for="email" class="form-label">Correo</label>
-                                    <input type="email" class="form-control" id="email" name="Email" placeholder="tucorreo@email.com" required>
-                                </div>
-
-                                <div class="col-md-6">
-                                    <label for="telefono" class="form-label">Teléfono</label>
-                                    <input type="tel" class="form-control" id="telefono" name="Telefono" placeholder="+569..." required>
-                                </div>
-                                <div class="col-md-6">
-                                    <label for="servicio" class="form-label">Servicio de Interés</label>
-                                    <select class="form-select" id="servicio" name="Servicio" required>
-                                        <option value="" selected disabled>Selecciona una opción...</option>
-                                        <option value="Investigación Educativa">Investigación Educativa</option>
-                                        <option value="Profesor / Docencia">Servicio de Profesor / Docencia</option>
-                                        <option value="Tutoría Académica">Tutoría Académica</option>
-                                        <option value="Asesoría Logística y Procesos">Asesoría Logística y Procesos</option>
-                                        <option value="Implementación de Simuladores/SAP">Implementación de Simuladores/SAP</option>
-                                        <option value="Diseño Curricular">Diseño Curricular</option>
-                                        <option value="Asesoría Digital">Asesoría Digital</option>
-                                        <option value="Otro">Otro</option>
-                                    </select>
-                                </div>
-
-                                <div class="col-12">
-                                    <label for="mensaje" class="form-label">Mensaje</label>
-                                    <textarea class="form-control" id="mensaje" name="Mensaje" rows="4" placeholder="Escribe aquí tu consulta..." required></textarea>
-                                </div>
-
-                                <div class="col-12 mt-4">
-                                    <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-
+                <script>
+                      document.addEventListener('DOMContentLoaded', function () {
+                        const params = new URLSearchParams(window.location.search);
+                        if (params.get('enviado') === '1') {
+                       document.getElementById('contact-form').style.display = 'none';
+                       const msgExito = document.getElementById('mensaje-exito');
+                       msgExito.style.display = 'block';
+                       msgExito.classList.add('mostrar');
+                       const seccionContacto = document.getElementById('contacto');
+                       if (seccionContacto) {
+                           seccionContacto.scrollIntoView({ behavior: 'smooth' });
+                       }
+                    }
+                 });
+               </script>
                     <div id="mensaje-exito" class="text-center mt-3" style="display: none;">
                         <i class="fas fa-check-circle fa-2x text-success mb-2"></i>
                         <h5 class="text-success">¡Mensaje Enviado con Éxito!</h5>
