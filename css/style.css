@@ -296,7 +296,7 @@ section {
 }
 
 .image-side {
-    background-image: url('../img/agenda-nueva.JPG') !important; 
+    background-image: url('../img/agenda-nueva.jpg') !important; 
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center bottom;
