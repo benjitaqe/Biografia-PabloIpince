@@ -1,180 +1,166 @@
 :root {
-
     --primary-color: #191970; 
-
     --secondary-color: #E68A00; 
-
     --light-color: #f8f9fa;
-
     --dark-color: #212529;
-
-}
-.navbar{
-    height: 8vh;
 }
 
-.navbar-nav{
-  width: 40vw;
-  align-items: center;
-  justify-content: space-between;
+body {
+    font-family: 'Open Sans', sans-serif; 
 }
 
-
-
-.img-section{
-
-    border-radius: 100%;
-
+h1, h2, h3, h4, h5, h6, .navbar-brand, .btn-primary, .lead {
+    font-family: 'Libre Baskerville', serif; 
 }
 
+.navbar {
+    height: auto;
+    min-height: 8vh;
+    transition: background-color 0.4s ease-in-out, padding 0.4s ease;
+    background-color: transparent !important;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
 
-
-
+.navbar.scrolled {
+    background-color: #0d6efd !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
 
 .navbar-brand {
-
-    font-weight: bold;
-
+    font-weight: 700;
     display: flex;
-
     align-items: center;
-
 }
 
+.navbar-nav {
+    width: auto !important;
+    gap: 0.35rem;
+    align-items: center;
+    justify-content: space-between;
+}
 
-
-
+.nav-link {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    font-size: 0.92rem;
+    padding-left: 0.55rem !important;
+    padding-right: 0.55rem !important;
+    white-space: nowrap;
+}
 
 .btn-warning {
-
     background-color: var(--secondary-color);
-
     border-color: var(--secondary-color);
-
     color: white;
-
 }
-
-
 
 .btn-warning:hover {
-
     background-color: #CC7A00; 
-
     border-color: #CC7A00;
-
+    color: white;
 }
-
-
 
 section {
-
     padding: 60px 0;
-
 }
 
-
-
-footer.bg-dark {
-
-    background-color: var(--dark-color) !important;
-    margin-top: auto !important;
+.img-section {
+    border-radius: 100%;
 }
-
-
 
 .card-title.text-primary {
-
     color: var(--primary-color) !important;
-
 }
-
-
 
 .card-title.text-warning i {
-
     color: var(--secondary-color) !important;
-
 }
 
-
-
 .card.border-primary {
-
     border-color: var(--primary-color) !important;
-
     border-width: 3px !important; 
-
 }
 
 .card.border-warning {
-
     border-color: var(--secondary-color) !important;
-
     border-width: 3px !important; 
+}
 
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
 }
 
 .hero-section {
-  position: relative;
-  overflow: hidden; 
-  background: #111; 
-  height: 70vh; 
-
+    position: relative;
+    overflow: hidden; 
+    background: #111; 
+    height: 70vh; 
 }
 
 #carouselExampleFade {
-  position: absolute; 
-  z-index: 1; 
-  top: 0; left: 0; right: 0; bottom: 0; 
+    position: absolute; 
+    z-index: 1; 
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0; 
 }
 
 #carouselExampleFade .carousel-inner,
 #carouselExampleFade .carousel-item {
-  height: 100%; 
+    height: 100%; 
 }
 
 #carouselExampleFade .carousel-item img {
-  object-fit: cover; 
-  height: 100%;
-  width: 100%;
+    object-fit: cover; 
+    height: 100%;
+    width: 100%;
 }
 
 .backgourd-azul::before {
-  width: 100vw;
-  content: "";
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: linear-gradient(rgba(30, 50, 100, 0.826), rgba(30, 50, 100, 0.6));
-  z-index: 4; 
+    width: 100vw;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(rgba(30, 50, 100, 0.826), rgba(30, 50, 100, 0.6));
+    z-index: 4; 
 }
 
 .hero-content {
-  position: absolute; 
-  z-index: 3; 
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0; 
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding-bottom: 10rem; 
+    position: absolute; 
+    z-index: 3; 
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 10rem; 
 }
 
-.boton-carousel{
-  z-index: 4 !important; 
+.boton-carousel {
+    z-index: 4 !important; 
 }
-footer{
-  height: 100%;
-}
-
 
 #quien-es .img-circular {
     width: 280px;
     height: 280px;
     object-fit: cover;
+    object-position: center top;
     border: 4px solid var(--primary-color);
     border-radius: 50%;
     margin: 0 auto; 
@@ -207,6 +193,197 @@ footer{
     white-space: nowrap;
 }
 
+.estudio-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.estudio-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+}
+
+.estudio-icon-primary {
+    background-color: rgba(25, 25, 112, 0.1);
+    color: var(--primary-color);
+}
+
+.estudio-icon-warning {
+    background-color: rgba(230, 138, 0, 0.14);
+    color: var(--secondary-color);
+}
+
+.book-cover {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background-color: #f8f9fa;
+    padding: 10px;
+}
+
+.premio-img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background-color: #f8f9fa;
+    padding: 10px;
+}
+
+.beneficio-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background-color: rgba(13, 110, 253, 0.1);
+    color: #0d6efd;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.floating-btn {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    right: 40px; 
+    border-radius: 50%;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.28);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float {
+    bottom: 40px;
+    background-color: #25d366;
+    color: #FFF;
+    font-size: 34px;
+}
+
+.whatsapp-float:hover {
+    background-color: #128C7E;
+    color: #FFF;
+    transform: scale(1.1);
+}
+
+.linkedin-float {
+    bottom: 115px; 
+    background-color: #0a66c2;
+    color: #FFF;
+    font-size: 30px;
+}
+
+.linkedin-float:hover {
+    background-color: #004182;
+    color: #FFF;
+    transform: scale(1.1);
+}
+
+.contact-container {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.image-side {
+    background-image: url('../img/agenda-nueva.jpg') !important; 
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-color: #e9ecef;
+    min-height: 100%;
+}
+
+.form-side {
+    background-color: #101820; 
+    color: white;
+    padding: 3rem;
+}
+
+.form-dark .form-control, 
+.form-dark .form-select {
+    background-color: #1f2a36;
+    border: 1px solid #34495e;
+    color: #ecf0f1;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form-dark .form-control:focus, 
+.form-dark .form-select:focus {
+    background-color: #2c3e50;
+    border-color: #3498db;
+    box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+    color: white;
+}
+
+.form-dark label {
+    color: #bdc3c7;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.form-dark .btn-primary {
+    background-color: #fff;
+    color: #101820;
+    border: none;
+    font-weight: 700;
+    padding: 12px;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.form-dark .btn-primary:hover {
+    background-color: #3498db;
+    color: white;
+}
+
+#mensaje-exito {
+    display: none;
+    padding: 20px;
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+footer {
+    height: 100%;
+}
+
+footer.bg-dark {
+    background-color: var(--dark-color) !important;
+    margin-top: auto !important;
+}
+
+@media (max-width: 991px) {
+    .image-side {
+        min-height: 350px;
+    }
+    .form-side {
+        padding: 2rem;
+    }
+    .navbar-collapse {
+        background-color: #0d6efd; 
+        padding: 1rem;
+        border-radius: 0 0 10px 10px;
+    }
+    .navbar-nav {
+        align-items: flex-start;
+    }
+}
+
 @media (max-width: 768px) {
     #quien-es .habilidades-container {
         flex-direction: column;
@@ -219,5 +396,18 @@ footer{
     }
     #quien-es .habilidades-lateral.derecha {
         align-items: center;
+    }
+    .floating-btn {
+        width: 50px;
+        height: 50px;
+        right: 20px;
+    }
+    .whatsapp-float {
+        bottom: 20px;
+        font-size: 28px;
+    }
+    .linkedin-float {
+        bottom: 82px;
+        font-size: 24px;
     }
 }
